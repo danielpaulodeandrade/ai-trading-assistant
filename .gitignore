@@ -21,3 +21,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Data files
+data/csv/*.csv
+data/md/*.md
+data/json/*.json
+data/txt/*.txt
+data/xml/*.xml
